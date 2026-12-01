@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0731-my-calendar-ii](https://github.com/praveen-n7/leetcode_dsa/tree/master/0731-my-calendar-ii) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/praveen-n7/leetcode_dsa/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0867-transpose-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0867-transpose-matrix) |
+| [0892-surface-area-of-3d-shapes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0892-surface-area-of-3d-shapes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/praveen-n7/leetcode_dsa/tree/master/0918-maximum-sum-circular-subarray) |
 | [0978-longest-turbulent-subarray](https://github.com/praveen-n7/leetcode_dsa/tree/master/0978-longest-turbulent-subarray) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/praveen-n7/leetcode_dsa/tree/master/1000-minimum-cost-to-merge-stones) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/praveen-n7/leetcode_dsa/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/praveen-n7/leetcode_dsa/tree/master/0509-fibonacci-number) |
 | [0528-random-pick-with-weight](https://github.com/praveen-n7/leetcode_dsa/tree/master/0528-random-pick-with-weight) |
+| [0892-surface-area-of-3d-shapes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0892-surface-area-of-3d-shapes) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/praveen-n7/leetcode_dsa/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/praveen-n7/leetcode_dsa/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/praveen-n7/leetcode_dsa/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0661-image-smoother](https://github.com/praveen-n7/leetcode_dsa/tree/master/0661-image-smoother) |
 | [0867-transpose-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0867-transpose-matrix) |
+| [0892-surface-area-of-3d-shapes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0892-surface-area-of-3d-shapes) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/praveen-n7/leetcode_dsa/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/praveen-n7/leetcode_dsa/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -591,4 +594,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0327-count-of-range-sum](https://github.com/praveen-n7/leetcode_dsa/tree/master/0327-count-of-range-sum) |
+## Geometry
+|  |
+| ------- |
+| [0892-surface-area-of-3d-shapes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0892-surface-area-of-3d-shapes) |
 <!---LeetCode Topics End-->
