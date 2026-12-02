@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/praveen-n7/leetcode_dsa/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/praveen-n7/leetcode_dsa/tree/master/0724-find-pivot-index) |
 | [0731-my-calendar-ii](https://github.com/praveen-n7/leetcode_dsa/tree/master/0731-my-calendar-ii) |
+| [0766-toeplitz-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0766-toeplitz-matrix) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/praveen-n7/leetcode_dsa/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0867-transpose-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0867-transpose-matrix) |
 | [0892-surface-area-of-3d-shapes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0892-surface-area-of-3d-shapes) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/praveen-n7/leetcode_dsa/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0661-image-smoother](https://github.com/praveen-n7/leetcode_dsa/tree/master/0661-image-smoother) |
+| [0766-toeplitz-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0867-transpose-matrix) |
 | [0892-surface-area-of-3d-shapes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0892-surface-area-of-3d-shapes) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/praveen-n7/leetcode_dsa/tree/master/1074-number-of-submatrices-that-sum-to-target) |
