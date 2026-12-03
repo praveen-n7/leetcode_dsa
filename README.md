@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/praveen-n7/leetcode_dsa/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/praveen-n7/leetcode_dsa/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/praveen-n7/leetcode_dsa/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/praveen-n7/leetcode_dsa/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/praveen-n7/leetcode_dsa/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/praveen-n7/leetcode_dsa/tree/master/0079-word-search) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/praveen-n7/leetcode_dsa/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/praveen-n7/leetcode_dsa/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/praveen-n7/leetcode_dsa/tree/master/0063-unique-paths-ii) |
 | [0118-pascals-triangle](https://github.com/praveen-n7/leetcode_dsa/tree/master/0118-pascals-triangle) |
 | [0264-ugly-number-ii](https://github.com/praveen-n7/leetcode_dsa/tree/master/0264-ugly-number-ii) |
 | [0486-predict-the-winner](https://github.com/praveen-n7/leetcode_dsa/tree/master/0486-predict-the-winner) |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/praveen-n7/leetcode_dsa/tree/master/0036-valid-sudoku) |
+| [0063-unique-paths-ii](https://github.com/praveen-n7/leetcode_dsa/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/praveen-n7/leetcode_dsa/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/praveen-n7/leetcode_dsa/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/praveen-n7/leetcode_dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
